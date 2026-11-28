@@ -1,0 +1,631 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-28T21:38:23+00:00",
+  "title": "Design System: DUSGRAD Posušje",
+  "extensions": {
+    "colorMeta": {
+      "board": {
+        "role": "neutral",
+        "displayName": "Scoreboard Black",
+        "canonical": "oklch(17.6% 0.004 345.7)",
+        "tonalRamp": [
+          "#0c0b0b",
+          "#262525",
+          "#434142",
+          "#636062",
+          "#848183",
+          "#a6a4a5",
+          "#cac8c9",
+          "#efeeef"
+        ]
+      },
+      "board-2": {
+        "role": "neutral",
+        "displayName": "Raised Panel",
+        "canonical": "oklch(21.4% 0.007 0.7)",
+        "tonalRamp": [
+          "#0c0b0b",
+          "#272425",
+          "#444142",
+          "#646061",
+          "#868182",
+          "#a8a4a5",
+          "#cbc8c9",
+          "#f0eeee"
+        ]
+      },
+      "board-well": {
+        "role": "neutral",
+        "displayName": "Board Well",
+        "canonical": "oklch(14.8% 0.004 345.9)",
+        "tonalRamp": [
+          "#0c0b0b",
+          "#262525",
+          "#434142",
+          "#636062",
+          "#848183",
+          "#a6a4a5",
+          "#cac8c9",
+          "#efeeef"
+        ],
+        "note": "Hardcoded literal in css/site.css (4 uses), not yet a :root custom property."
+      },
+      "board-line": {
+        "role": "neutral",
+        "displayName": "Board Joint",
+        "canonical": "rgba(255, 241, 207, .13)",
+        "tonalRamp": [
+          "#0f0b03",
+          "#2b2415",
+          "#4a412c",
+          "#6b6045",
+          "#8d8165",
+          "#aea48c",
+          "#d1c9b5",
+          "#f4eedf"
+        ]
+      },
+      "bulb": {
+        "role": "neutral",
+        "displayName": "Bulb White",
+        "canonical": "oklch(96.1% 0.047 88.3)",
+        "tonalRamp": [
+          "#0f0b03",
+          "#2b2415",
+          "#4a412c",
+          "#6b6045",
+          "#8d8165",
+          "#aea48c",
+          "#d1c9b5",
+          "#f4eedf"
+        ]
+      },
+      "bulb-dim": {
+        "role": "neutral",
+        "displayName": "Dimmed Bulb",
+        "canonical": "oklch(70.8% 0.021 72.5)",
+        "tonalRamp": [
+          "#0e0b07",
+          "#29241e",
+          "#474139",
+          "#686056",
+          "#8a8176",
+          "#aba49a",
+          "#cec8c0",
+          "#f2eee8"
+        ]
+      },
+      "bulb-off": {
+        "role": "neutral",
+        "displayName": "Dark Bulb",
+        "canonical": "oklch(26.7% 0.009 6.3)",
+        "tonalRamp": [
+          "#0d0a0b",
+          "#282425",
+          "#464041",
+          "#665f60",
+          "#878081",
+          "#a9a3a4",
+          "#cdc8c8",
+          "#f1edee"
+        ]
+      },
+      "bulb-off-ink": {
+        "role": "neutral",
+        "displayName": "Dark Bulb Ink",
+        "canonical": "oklch(74.1% 0.013 11.1)",
+        "tonalRamp": [
+          "#0d0a0a",
+          "#292424",
+          "#474041",
+          "#685f5f",
+          "#898080",
+          "#aba3a3",
+          "#cec7c8",
+          "#f2eded"
+        ]
+      },
+      "signal-white": {
+        "role": "neutral",
+        "displayName": "Signal White",
+        "canonical": "oklch(100.0% 0.000 89.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ],
+        "note": "Written as #fff literal in css/site.css."
+      },
+      "red": {
+        "role": "primary",
+        "displayName": "Home Red",
+        "canonical": "oklch(60.3% 0.235 27.0)",
+        "tonalRamp": [
+          "#2a0000",
+          "#580000",
+          "#890000",
+          "#be0001",
+          "#e73331",
+          "#ff7065",
+          "#ffa396",
+          "#ffd3c8"
+        ]
+      },
+      "red-deep": {
+        "role": "primary",
+        "displayName": "Deep Home Red",
+        "canonical": "oklch(52.2% 0.204 27.0)",
+        "tonalRamp": [
+          "#270000",
+          "#520000",
+          "#810007",
+          "#b4181b",
+          "#dc463f",
+          "#f77a6e",
+          "#ffa99d",
+          "#ffd7cd"
+        ]
+      },
+      "red-press": {
+        "role": "primary",
+        "displayName": "Pressed Red",
+        "canonical": "oklch(45.6% 0.178 27.0)",
+        "tonalRamp": [
+          "#240000",
+          "#4d0003",
+          "#7a1514",
+          "#ab2c28",
+          "#d25249",
+          "#ee8176",
+          "#ffaea3",
+          "#ffdbd1"
+        ],
+        "note": "Hardcoded literal in css/site.css (2 hover uses), not yet a :root custom property."
+      },
+      "red-lit": {
+        "role": "primary",
+        "displayName": "Lit Red",
+        "canonical": "oklch(67.1% 0.217 23.6)",
+        "tonalRamp": [
+          "#280000",
+          "#540000",
+          "#84000e",
+          "#b80022",
+          "#e13d44",
+          "#fc7571",
+          "#ffa59f",
+          "#ffd5cf"
+        ]
+      },
+      "blue": {
+        "role": "secondary",
+        "displayName": "Away Blue",
+        "canonical": "oklch(50.4% 0.149 255.6)",
+        "tonalRamp": [
+          "#000927",
+          "#002350",
+          "#0d417d",
+          "#2260ad",
+          "#4583d3",
+          "#74a8ec",
+          "#a2ccff",
+          "#d1f1ff"
+        ]
+      },
+      "blue-lit": {
+        "role": "secondary",
+        "displayName": "Lit Away Blue",
+        "canonical": "oklch(61.8% 0.155 255.3)",
+        "tonalRamp": [
+          "#000927",
+          "#002351",
+          "#08417f",
+          "#1c60b0",
+          "#4183d5",
+          "#71a8ee",
+          "#a0ccff",
+          "#d0f2ff"
+        ]
+      },
+      "concrete": {
+        "role": "neutral",
+        "displayName": "Terrace Concrete",
+        "canonical": "oklch(91.2% 0.004 106.5)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#252524",
+          "#424240",
+          "#61615f",
+          "#828280",
+          "#a5a5a3",
+          "#c9c9c7",
+          "#eeeeed"
+        ]
+      },
+      "riser": {
+        "role": "neutral",
+        "displayName": "Seat Riser",
+        "canonical": "oklch(83.1% 0.007 106.5)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#252523",
+          "#42423f",
+          "#61615d",
+          "#83837e",
+          "#a5a5a1",
+          "#c9c9c6",
+          "#efefec"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Terrace Ink",
+        "canonical": "oklch(24.0% 0.006 0.6)",
+        "tonalRamp": [
+          "#0c0b0b",
+          "#272425",
+          "#444142",
+          "#646061",
+          "#868182",
+          "#a8a4a5",
+          "#cbc8c9",
+          "#f0eeee"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Weathered Ink",
+        "canonical": "oklch(44.7% 0.011 8.9)",
+        "tonalRamp": [
+          "#0d0a0b",
+          "#282424",
+          "#464041",
+          "#675f60",
+          "#888081",
+          "#aaa3a4",
+          "#cdc7c8",
+          "#f2edee"
+        ]
+      },
+      "joint": {
+        "role": "neutral",
+        "displayName": "Concrete Joint",
+        "canonical": "rgba(34, 30, 31, .16)",
+        "tonalRamp": [
+          "#0c0b0b",
+          "#272425",
+          "#444142",
+          "#646061",
+          "#868182",
+          "#a8a4a5",
+          "#cbc8c9",
+          "#f0eeee"
+        ]
+      },
+      "logo-ink": {
+        "role": "neutral",
+        "displayName": "Logo Ink",
+        "canonical": "oklch(33.3% 0.006 0.4)",
+        "tonalRamp": [
+          "#0c0b0b",
+          "#272425",
+          "#444142",
+          "#646061",
+          "#858182",
+          "#a8a4a5",
+          "#cbc8c9",
+          "#f0eeee"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The single hero headline, uppercase, signal white on the board."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headlines on both grounds."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Terrace step titles."
+      },
+      "title-sm": {
+        "displayName": "Title Small",
+        "purpose": "Reference fixture names (1.35rem) and construction scope rows (1.6rem)."
+      },
+      "body-lg": {
+        "displayName": "Body Large",
+        "purpose": "Section and hero ledes, 42-48ch."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text, tabular figures site-wide."
+      },
+      "label-action": {
+        "displayName": "Label Action",
+        "purpose": "Buttons, tabs, line-of-work buttons, arrow links (1.05-1.3rem)."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Field labels, table heads, legends, data terms, demo labels (0.78-0.95rem)."
+      },
+      "digits": {
+        "displayName": "Digits",
+        "purpose": "Doto dot-matrix for every quantity: unit IDs, floors, counts, years, score and phone fields (0.8-3.2rem)."
+      }
+    },
+    "shadows": [],
+    "depth": [
+      {
+        "name": "board-well",
+        "value": "#0c0a0b",
+        "purpose": "Recess behind lit content: unit board, fixed digit fields, replay screen."
+      },
+      {
+        "name": "board-2",
+        "value": "var(--board-2)",
+        "purpose": "Interactive panels on the board."
+      },
+      {
+        "name": "bulb-hotspot",
+        "value": "radial-gradient(circle at 35% 35%, #fff 0 25%, var(--bulb) 60%)",
+        "purpose": "Lit bulb; reserved variant uses #9cc4f2 to var(--blue-lit)."
+      },
+      {
+        "name": "cell-grain",
+        "value": "radial-gradient(circle at center, rgba(0,0,0,.28) 0 1.1px, transparent 1.6px) 0 0 / 6px 6px",
+        "purpose": "Bulb-matrix dot grain on unit cells."
+      },
+      {
+        "name": "terrace-marks",
+        "value": "SVG lines every 32px at 5% ink, vertical joint every 480px at 8% ink",
+        "purpose": "Board marks on the concrete page ground."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Default easing for state transitions and reveals."
+      },
+      {
+        "name": "state-fast",
+        "value": "0.15s",
+        "purpose": "Button and fixture colour changes."
+      },
+      {
+        "name": "state",
+        "value": "0.18-0.2s",
+        "purpose": "Line-of-work and cell brightness changes."
+      },
+      {
+        "name": "power",
+        "value": "power .55s steps(1, end) both; delay 250ms + 150ms per floor from the ground + 55ms per cell",
+        "purpose": "Load: bulbs power on floor by floor from the ground row with a stepped flicker; score digits follow from 900ms."
+      },
+      {
+        "name": "chase",
+        "value": "chase .5s var(--ease); delay 60ms per cell",
+        "purpose": "Hover or focus on a floor sweeps its bulbs."
+      },
+      {
+        "name": "flip",
+        "value": "flip .45s var(--ease): perspective(900px) rotateX(-70deg) to 0",
+        "purpose": "Substitution board flipping into place."
+      },
+      {
+        "name": "wipe",
+        "value": "wipe .5s var(--ease): clip-path inset(0 100% 0 0) to inset(0)",
+        "purpose": "Replay screen photo change."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animation: none; transition-duration: .01ms",
+        "purpose": "All motion off under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "xs",
+        "value": "480px"
+      },
+      {
+        "name": "sm",
+        "value": "560px"
+      },
+      {
+        "name": "md",
+        "value": "640px"
+      },
+      {
+        "name": "gutter",
+        "value": "720px"
+      },
+      {
+        "name": "rail",
+        "value": "900px"
+      },
+      {
+        "name": "lg",
+        "value": "960px"
+      }
+    ],
+    "focus": [
+      {
+        "name": "focus-concrete",
+        "value": "outline: 3px solid var(--ink); outline-offset: 3px",
+        "purpose": "Focus on concrete."
+      },
+      {
+        "name": "focus-board",
+        "value": "outline: 3px solid var(--bulb); outline-offset: 3px",
+        "purpose": "Focus on the board (.board sets --focus)."
+      },
+      {
+        "name": "selected-cell",
+        "value": "outline: 3px solid var(--red-lit); outline-offset: 3px",
+        "purpose": "Selected unit cell."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Deep-red plate for inquiry submits and the unit panel's main action.",
+      "html": "<button class=\"ds-btn-red\" type=\"button\">Pošaljite upit</button>",
+      "css": ".ds-btn-red { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:0 22px; font:700 1.1rem/1 var(--label, \"Barlow Condensed\", sans-serif); text-transform:uppercase; letter-spacing:.06em; border:2px solid transparent; border-radius:0; background:var(--red-deep, #c4141b); color:#fff; cursor:pointer; transition:background-color .15s; } .ds-btn-red:hover { background:#a30f15; } .ds-btn-red:focus-visible { outline:3px solid var(--ink, #221e1f); outline-offset:3px; }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Secondary action on the board; the hairline border lights on hover.",
+      "html": "<div class=\"ds-board\"><button class=\"ds-btn-ghost\" type=\"button\">Nazovite</button></div>",
+      "css": ".ds-board { background:var(--board, #121011); padding:20px; } .ds-btn-ghost { display:inline-flex; align-items:center; min-height:48px; padding:0 22px; font:700 1.1rem/1 var(--label, \"Barlow Condensed\", sans-serif); text-transform:uppercase; letter-spacing:.06em; border:2px solid var(--board-line, rgba(255,241,207,.13)); border-radius:0; background:transparent; color:var(--bulb, #fff1cf); cursor:pointer; transition:border-color .15s; } .ds-btn-ghost:hover { border-color:var(--bulb, #fff1cf); } .ds-btn-ghost:focus-visible { outline:3px solid var(--bulb, #fff1cf); outline-offset:3px; }"
+    },
+    {
+      "name": "Ink Button",
+      "kind": "button",
+      "refersTo": "button-ink",
+      "description": "Black plate for the primary action inside a concrete section.",
+      "html": "<button class=\"ds-btn-ink\" type=\"button\">Zatražite ponudu</button>",
+      "css": ".ds-btn-ink { display:inline-flex; align-items:center; min-height:48px; padding:0 22px; font:700 1.1rem/1 var(--label, \"Barlow Condensed\", sans-serif); text-transform:uppercase; letter-spacing:.06em; border:2px solid transparent; border-radius:0; background:var(--board, #121011); color:var(--bulb, #fff1cf); cursor:pointer; transition:background-color .15s, color .15s; } .ds-btn-ink:hover { background:var(--red-deep, #c4141b); color:#fff; } .ds-btn-ink:focus-visible { outline:3px solid var(--ink, #221e1f); outline-offset:3px; }"
+    },
+    {
+      "name": "Line-of-Work Button",
+      "kind": "button",
+      "refersTo": "line-of-work",
+      "description": "Hero route button: bulb, caps label, border chevron; lights to bulb white on hover.",
+      "html": "<div class=\"ds-board\"><a class=\"ds-line\" href=\"#\"><i class=\"ds-bulb\"></i><span>Odaberite stan</span></a></div>",
+      "css": ".ds-board { background:var(--board, #121011); padding:20px; } .ds-line { display:flex; align-items:center; gap:14px; min-height:56px; max-width:420px; padding:0 18px; border:1px solid var(--board-line, rgba(255,241,207,.13)); background:var(--board-2, #1c1819); color:var(--bulb, #fff1cf); font:700 1.3rem/1 var(--label, \"Barlow Condensed\", sans-serif); text-transform:uppercase; letter-spacing:.05em; text-decoration:none; transition:background-color .18s cubic-bezier(.16,1,.3,1), color .18s cubic-bezier(.16,1,.3,1); } .ds-line::after { content:\"\"; margin-left:auto; width:12px; height:12px; border-top:2.5px solid currentColor; border-right:2.5px solid currentColor; transform:rotate(45deg); } .ds-bulb { width:14px; height:14px; border-radius:50%; flex:none; background:radial-gradient(circle at 35% 35%, #fff 0 25%, var(--bulb, #fff1cf) 60%); } .ds-line:hover { background:var(--bulb, #fff1cf); color:var(--board, #121011); } .ds-line:hover .ds-bulb { background:var(--red-deep, #c4141b); } .ds-line:focus-visible { outline:3px solid var(--bulb, #fff1cf); outline-offset:3px; }"
+    },
+    {
+      "name": "Board Rail Navigation",
+      "kind": "nav",
+      "refersTo": "nav-tab",
+      "description": "Top rail on the board: tabs as lit board tabs, phone as a deep-red plate.",
+      "html": "<header class=\"ds-rail\"><nav class=\"ds-tabs\"><a href=\"#\">Stanovi</a><a href=\"#\">Najam</a><a href=\"#\">Gradnja</a><a href=\"#\">Reference</a><a href=\"#\">Kontakt</a></nav><a class=\"ds-rail-tel\" href=\"#\">+387 63 351 288</a></header>",
+      "css": ".ds-rail { display:flex; align-items:center; gap:28px; flex-wrap:wrap; padding:18px 24px; background:var(--board, #121011); border-bottom:1px solid var(--board-line, rgba(255,241,207,.13)); } .ds-tabs { display:flex; gap:4px; margin-left:auto; } .ds-tabs a { font:600 1.05rem/1 var(--label, \"Barlow Condensed\", sans-serif); text-transform:uppercase; letter-spacing:.07em; text-decoration:none; padding:11px 14px; border:1px solid transparent; color:var(--bulb, #fff1cf); } .ds-tabs a:hover { border-color:var(--board-line, rgba(255,241,207,.13)); background:var(--board-2, #1c1819); } .ds-tabs a:focus-visible, .ds-rail-tel:focus-visible { outline:3px solid var(--bulb, #fff1cf); outline-offset:3px; } .ds-rail-tel { font:700 1.05rem/1 var(--label, \"Barlow Condensed\", sans-serif); letter-spacing:.05em; text-decoration:none; padding:11px 16px; background:var(--red-deep, #c4141b); color:#fff; } .ds-rail-tel:hover { background:#a30f15; }"
+    },
+    {
+      "name": "Unit Board Row",
+      "kind": "custom",
+      "refersTo": "unit-cell-free",
+      "description": "Signature: one floor of the building as bulb panels in the three states, floor label and free count in Doto.",
+      "html": "<div class=\"ds-sb\"><div class=\"ds-sb-row\"><span class=\"ds-sb-label\">3</span><div class=\"ds-cells\"><button class=\"ds-cell is-on\" type=\"button\"><span class=\"ds-id\">3A</span><span class=\"ds-meta\"><span>2 sobe</span><span>64 m²</span></span></button><button class=\"ds-cell is-res\" type=\"button\"><span class=\"ds-id\">3B</span><span class=\"ds-meta\"><span>3 sobe</span><span>81 m²</span></span></button><button class=\"ds-cell\" type=\"button\"><span class=\"ds-id\">3C</span><span class=\"ds-meta\"><span>2 sobe</span><span>58 m²</span></span></button><button class=\"ds-cell is-on\" type=\"button\"><span class=\"ds-id\">3D</span><span class=\"ds-meta\"><span>1 soba</span><span>42 m²</span></span></button></div><span class=\"ds-sb-count\">2/4</span></div></div>",
+      "css": ".ds-sb { background:#0c0a0b; border:1px solid var(--board-line, rgba(255,241,207,.13)); padding:18px; } .ds-sb-row { display:grid; grid-template-columns:44px 1fr 52px; gap:10px; align-items:center; } .ds-sb-label, .ds-sb-count, .ds-id { font-family:var(--digits, \"Doto\", monospace); font-weight:800; letter-spacing:.02em; font-variant-numeric:tabular-nums; line-height:1; } .ds-sb-label { font-size:1.9rem; color:var(--red-lit, #ff4a50); text-align:center; } .ds-sb-count { font-size:1.15rem; color:var(--bulb-dim, #a99f93); text-align:right; } .ds-cells { display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:7px; } .ds-cell { min-height:62px; padding:8px 10px; border:0; border-radius:0; cursor:pointer; text-align:left; display:grid; align-content:space-between; gap:2px; background-color:var(--bulb-off, #2a2425); color:var(--bulb-off-ink, #b3a8a9); background-image:radial-gradient(circle at center, rgba(0,0,0,.28) 0 1.1px, transparent 1.6px); background-size:6px 6px; transition:filter .2s cubic-bezier(.16,1,.3,1); } .ds-id { font-size:1.45rem; } .ds-meta { display:flex; justify-content:space-between; gap:6px; font:600 .82rem/1.1 var(--label, \"Barlow Condensed\", sans-serif); text-transform:uppercase; letter-spacing:.04em; } .ds-cell.is-on { background-color:var(--bulb, #fff1cf); color:var(--board, #121011); } .ds-cell.is-res { background-color:var(--blue, #1c63b7); color:#fff; } .ds-cell:hover { filter:brightness(1.12); } .ds-cell:not(.is-on):not(.is-res):hover { filter:brightness(1.5); } .ds-cell:focus-visible { outline:3px solid var(--bulb, #fff1cf); outline-offset:3px; } .ds-cell:active { outline:3px solid var(--red-lit, #ff4a50); outline-offset:3px; }"
+    },
+    {
+      "name": "Substitution Board",
+      "kind": "card",
+      "refersTo": "substitution-number",
+      "description": "Unit detail panel: coloured number field beside a raised data body.",
+      "html": "<article class=\"ds-sub\"><div class=\"ds-sub-num\">3B</div><div class=\"ds-sub-body\"><h3 class=\"ds-sub-title\">Stan 3B</h3><dl class=\"ds-sub-data\"><div><dt>Površina</dt><dd>81 m²</dd></div><div><dt>Sobe</dt><dd>3</dd></div><div><dt>Kat</dt><dd>3</dd></div></dl></div></article>",
+      "css": ".ds-sub { display:grid; grid-template-columns:auto 1fr; border:1px solid var(--board-line, rgba(255,241,207,.13)); background:var(--board-2, #1c1819); color:var(--bulb, #fff1cf); } .ds-sub-num { display:grid; place-items:center; padding:0 22px; min-width:120px; background:var(--red, #ed1c24); color:#fff; font:800 3rem/1 var(--digits, \"Doto\", monospace); font-variant-numeric:tabular-nums; } .ds-sub-body { padding:16px 18px 18px; display:grid; gap:12px; } .ds-sub-title { margin:0; font:700 1.5rem/1 var(--label, \"Barlow Condensed\", sans-serif); text-transform:uppercase; letter-spacing:.04em; color:#fff; } .ds-sub-data { margin:0; display:grid; grid-template-columns:repeat(auto-fit, minmax(120px,1fr)); gap:0 16px; } .ds-sub-data div { padding:7px 0; border-top:1px solid var(--board-line, rgba(255,241,207,.13)); } .ds-sub-data dt { font:600 .78rem/1.2 var(--label, \"Barlow Condensed\", sans-serif); text-transform:uppercase; letter-spacing:.07em; color:var(--bulb-dim, #a99f93); } .ds-sub-data dd { margin:0; font-weight:600; }"
+    },
+    {
+      "name": "Fixed-Field Digits",
+      "kind": "custom",
+      "refersTo": "fixed-field",
+      "description": "Score rail quantity: one recessed cell per digit.",
+      "html": "<div class=\"ds-board\"><dl class=\"ds-score\"><dt>Prva zgrada</dt><dd><span class=\"ds-f\">2</span><span class=\"ds-f\">0</span><span class=\"ds-f\">1</span><span class=\"ds-f\">0</span></dd></dl></div>",
+      "css": ".ds-board { background:var(--board, #121011); padding:20px; } .ds-score { margin:0; display:grid; gap:10px; } .ds-score dt { font:600 .9rem/1.2 var(--label, \"Barlow Condensed\", sans-serif); text-transform:uppercase; letter-spacing:.08em; color:var(--bulb-dim, #a99f93); } .ds-score dd { margin:0; display:flex; gap:4px; } .ds-f { display:grid; place-items:center; width:1.05em; height:1.35em; font:800 2.6rem/1 var(--digits, \"Doto\", monospace); font-variant-numeric:tabular-nums; background:#0c0a0b; border:1px solid var(--board-line, rgba(255,241,207,.13)); color:var(--bulb, #fff1cf); transition:color .15s, border-color .15s; } .ds-score:hover .ds-f { color:var(--red-lit, #ff4a50); border-color:var(--red-lit, #ff4a50); }"
+    },
+    {
+      "name": "Interest Chip",
+      "kind": "chip",
+      "refersTo": "chip-interest",
+      "description": "Form choice chip; checked lights to bulb white and its bulb turns home red.",
+      "html": "<div class=\"ds-board\"><label class=\"ds-chip\"><input type=\"radio\" name=\"ds-i\" checked><span>Stan</span></label> <label class=\"ds-chip\"><input type=\"radio\" name=\"ds-i\"><span>Poslovni prostor</span></label></div>",
+      "css": ".ds-board { background:var(--board, #121011); padding:20px; color:var(--bulb, #fff1cf); } .ds-chip { position:relative; display:inline-block; cursor:pointer; } .ds-chip input { position:absolute; opacity:0; inset:0; margin:0; cursor:pointer; } .ds-chip span { display:inline-flex; align-items:center; gap:10px; min-height:46px; padding:0 16px; border:1px solid var(--board-line, rgba(255,241,207,.13)); font:700 1.05rem/1 var(--label, \"Barlow Condensed\", sans-serif); text-transform:uppercase; letter-spacing:.05em; } .ds-chip span::before { content:\"\"; width:12px; height:12px; border-radius:50%; background:var(--bulb-off, #2a2425); border:1px solid rgba(255,241,207,.25); } .ds-chip:hover span { border-color:rgba(255,241,207,.5); } .ds-chip input:checked + span { background:var(--bulb, #fff1cf); color:var(--board, #121011); border-color:var(--bulb, #fff1cf); } .ds-chip input:checked + span::before { background:var(--red, #ed1c24); border-color:var(--red, #ed1c24); } .ds-chip input:focus-visible + span { outline:3px solid var(--bulb, #fff1cf); outline-offset:3px; }"
+    },
+    {
+      "name": "Board Input Field",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Square raised field on the board with caps label; red-lit border when invalid.",
+      "html": "<div class=\"ds-board\"><div class=\"ds-field\"><label for=\"ds-tel\">Telefon</label><input id=\"ds-tel\" type=\"tel\" placeholder=\"063 123 456\"></div></div>",
+      "css": ".ds-board { background:var(--board, #121011); padding:20px; } .ds-field { display:grid; gap:7px; } .ds-field label { font:600 .95rem/1.2 var(--label, \"Barlow Condensed\", sans-serif); text-transform:uppercase; letter-spacing:.07em; color:var(--bulb-dim, #a99f93); } .ds-field input { width:100%; min-height:50px; padding:10px 14px; border:1px solid rgba(255,241,207,.28); border-radius:0; background:var(--board-2, #1c1819); color:var(--bulb, #fff1cf); font:400 1.05rem/1.4 var(--body, \"Barlow\", sans-serif); caret-color:var(--red, #ed1c24); } .ds-field input:hover { border-color:rgba(255,241,207,.5); } .ds-field input:focus-visible { outline:3px solid var(--bulb, #fff1cf); outline-offset:3px; } .ds-field input[aria-invalid=\"true\"] { border:2px solid var(--red-lit, #ff4a50); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Stadium Scoreboard",
+    "overview": "DUSGRAD lives in Naselje stadion, and the system borrows the stadium's two materials literally: matte scoreboard black panels lit by warm-white bulbs, and the pale board-marked concrete of the terraces. Every surface is one or the other. The scoreboard carries the things a buyer acts on (the building's units, the phone number, the inquiry form); the concrete carries the explanation (three lines of work, construction scope, the dated reference list). Home red and away blue come straight from the logo and act as the two club colours.\n\nInformation is shown, not described. Apartments are bulb panels in a floor-by-floor matrix, quantities sit in fixed digit fields like match scores, and sections step down the page like stand tiers with painted seat-row numbers. Type is condensed stadium signage in capitals; reading text is a plain humanist sans in sentence case. Density is scoreboard-tight inside the board and generous between tiers.\n\nThe system rejects the developer-site default of a render hero over three rounded service cards. There are no rounded containers, no drop shadows and no greys between the two grounds; light comes only from the bulbs.",
+    "keyCharacteristics": [
+      "Two grounds only: scoreboard black and terrace concrete.",
+      "Lit / blue / dark bulbs are the whole state vocabulary.",
+      "Every quantity owns fixed digit positions in a dot-matrix face.",
+      "Condensed uppercase signage over a plain sentence-case body.",
+      "Square corners everywhere; only bulbs are round.",
+      "Flat surfaces; depth is a darker recess, never a lifted shadow."
+    ],
+    "rules": [
+      {
+        "name": "The Two-Ground Rule",
+        "body": "A surface is either scoreboard black or terrace concrete. No mid-grey sections, no tinted cards, no gradients between them. On the board, depth moves only between `board-well`, `board` and `board-2`.",
+        "section": "colors"
+      },
+      {
+        "name": "The Three-Bulb Rule",
+        "body": "Availability has exactly three states: lit warm white (free), blue (reserved), dark (sold or let). Never add green, amber or a fourth state; the legend always shows all three.",
+        "section": "colors"
+      },
+      {
+        "name": "The Deep Red for Words Rule",
+        "body": "Small text on red sits on `red-deep` (6.1:1 with white). Brand `red` takes white only for large digits or none at all (4.4:1).",
+        "section": "colors"
+      },
+      {
+        "name": "The Away-Blue Demo Rule",
+        "body": "Demonstration data is always labelled, and the label is set in `label` caps in `blue-lit`.",
+        "section": "colors"
+      },
+      {
+        "name": "The Fixed-Field Rule",
+        "body": "Every quantity is Doto with tabular figures, and headline quantities (the score row, the big phone number) put each digit in its own fixed cell (`fixed-field`) so numbers never reflow.",
+        "section": "typography"
+      },
+      {
+        "name": "The Signage Caps Rule",
+        "body": "Display, headlines, titles and labels are uppercase condensed. Body copy is never uppercase and never condensed.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tier Step Rule",
+        "body": "Concrete sections read as stand tiers. Each step is capped by a 3px ink rule and closed by a 22px riser band carrying its seat-row number (\"RED 01\") in Doto. At 960px and up the three terrace steps indent 0, 7% and 14%. Ordered lists on concrete (construction scope, references) start under the same 3px ink rule.",
+        "section": "layout"
+      },
+      {
+        "name": "The Lit-Not-Lifted Rule",
+        "body": "Nothing floats. Emphasis comes from lighting a surface (bulb white, `brightness()` on hover), never from a shadow or a lift.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do put every surface on scoreboard black (#121011) or terrace concrete (#e2e2df), and move depth on the board only between `board-well`, `board` and `board-2`.",
+      "Do show availability only as lit (`bulb`), blue (`blue`) or dark (`bulb-off`) bulbs, with the three-state legend beside it.",
+      "Do set every quantity in Doto with tabular figures, and give headline numbers fixed per-digit cells.",
+      "Do put small white text on `red-deep` (#c4141b), keeping brand `red` for the logo, large digits and the checked bulb.",
+      "Do label demonstration data in `blue-lit` label caps wherever it appears.",
+      "Do close each terrace tier with the 3px ink rule and a riser seat-row number.",
+      "Do keep motion to bulb behaviour: floor-by-floor power-on at load, flicker-on state changes, the floor chase; all of it off under reduced motion."
+    ],
+    "donts": [
+      "Don't use a render hero over three service cards.",
+      "Don't round corners on anything except bulbs.",
+      "Don't add drop shadows or lifted cards; light a surface instead.",
+      "Don't introduce greys, tints or gradients between the two grounds, or a fourth availability colour.",
+      "Don't set body copy in uppercase or in the condensed faces.",
+      "Don't use icon glyphs or icon fonts for direction; draw chevrons with borders."
+    ]
+  }
+}
