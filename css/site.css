@@ -39,7 +39,7 @@
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; scrollbar-color: var(--ink) var(--concrete); }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 body {
-  margin: 0; background: var(--concrete) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='96'%3E%3Cpath d='M0 31.5H480M0 63.5H480M0 95.5H480' stroke='%23221e1f' stroke-opacity='.05'/%3E%3Cpath d='M479.5 0V96' stroke='%23221e1f' stroke-opacity='.08'/%3E%3C/svg%3E") 0 0 / 480px 96px; color: var(--ink);
+  margin: 0; background: var(--concrete) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='132'%3E%3Crect y='0' width='8' height='22' fill='%23221e1f' fill-opacity='.018'/%3E%3Crect y='52' width='8' height='18' fill='%23221e1f' fill-opacity='.026'/%3E%3Crect y='98' width='8' height='34' fill='%23221e1f' fill-opacity='.012'/%3E%3Cpath d='M0 22.5H8M0 51.5H8M0 70.5H8M0 97.5H8M0 131.5H8' stroke='%23221e1f' stroke-opacity='.05'/%3E%3C/svg%3E") 0 0 / 8px 132px; color: var(--ink);
   font: 400 1.0625rem/1.55 var(--body); overflow-x: hidden;
   font-variant-numeric: tabular-nums; caret-color: var(--red);
 }
@@ -351,9 +351,9 @@ img { max-width: 100%; display: block; }
 @media (min-width: 960px) { .contact-grid { grid-template-columns: .9fr 1.1fr; gap: 80px; } }
 .contact-info { display: grid; gap: 22px; align-content: start; }
 .contact .h2 { color: #fff; }
-.big-tel { display: flex; flex-wrap: wrap; gap: 10px 14px; text-decoration: none; justify-self: start; color: var(--bulb); }
-.tel-group { display: flex; gap: 4px; }
-.big-tel .f { display: grid; place-items: center; width: 1.05em; height: 1.35em; font-size: clamp(1.5rem, 3.4vw, 2.5rem); line-height: 1; background: #0c0a0b; border: 1px solid var(--board-line); }
+.big-tel { display: flex; flex-wrap: nowrap; gap: clamp(6px, 1.2vw, 14px); text-decoration: none; justify-self: start; color: var(--bulb); }
+.tel-group { display: flex; gap: 3px; flex: none; }
+.big-tel .f { display: grid; place-items: center; width: 1.05em; height: 1.35em; font-size: clamp(1.05rem, 2.4vw, 1.9rem); line-height: 1; background: #0c0a0b; border: 1px solid var(--board-line); }
 .big-tel:hover .f { color: var(--red-lit); border-color: var(--red-lit); }
 .contact-data { display: grid; border-top: 1px solid var(--board-line); }
 .contact-data div { display: grid; grid-template-columns: 9rem 1fr; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--board-line); }
@@ -443,4 +443,11 @@ img { max-width: 100%; display: block; }
 @media (max-width: 899px) {
   .tabs { overflow: visible; justify-content: space-between; gap: 0; }
   .tabs a { padding: 10px 4px; font-size: .92rem; letter-spacing: .04em; }
+}
+
+/* m² nikad ne puca u dva reda; u uskim poslovnim ćelijama na mobitelu red P već znači najam */
+.cell .c-meta > span:last-child { white-space: nowrap; }
+@media (max-width: 559px) {
+  .sb-row.is-shop .cell:not(.span2) .c-meta > span:first-child { display: none; }
+  .sb-row.is-shop .cell:not(.span2) .c-meta { justify-content: flex-end; }
 }
