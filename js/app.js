@@ -21,6 +21,12 @@
 
   /* ---------- kontakt podaci iz jednog mjesta ---------- */
   $$("[data-tel]").forEach(function (a) { a.href = "tel:" + F.telefonLink; if (!a.closest(".sub")) a.textContent = F.telefon; });
+  $$("[data-tel-fields]").forEach(function (a) {
+    a.setAttribute("aria-label", "Nazovite " + F.telefon);
+    a.innerHTML = F.telefon.split(" ").map(function (g) {
+      return '<span class="tel-group" aria-hidden="true">' + g.split("").map(function (ch) { return '<span class="f digits">' + ch + "</span>"; }).join("") + "</span>";
+    }).join("");
+  });
   $$("[data-mail]").forEach(function (a) { a.href = "mailto:" + F.email; a.textContent = F.email; });
   $$("[data-map]").forEach(function (a) { a.href = F.karta; a.textContent = F.adresa + ", Posušje"; });
   $$("[data-hours]").forEach(function (e) { e.textContent = F.radnoVrijeme; });
@@ -51,7 +57,7 @@
     row.setAttribute("aria-label", k.naziv + ": " + free + " od " + k.jedinice.length + " slobodno");
     var cells = k.jedinice.map(function (u, ci) {
       var span = k.poslovni && k.jedinice.length === 3 && ci === 2 ? " span2" : "";
-      var sub = u.poslovni ? "Najam" : u.sobe + (u.sobe === 1 ? " soba" : " sobe");
+      var sub = u.poslovni ? "Najam" : '<span class="long">' + u.sobe + (u.sobe === 1 ? " soba" : " sobe") + '</span><span class="short" aria-hidden="true">' + u.sobe + "S</span>";
       return '<button type="button" class="cell ' + BULB[u.status] + span + '" data-unit="' + u.id + '"' +
         ' style="--d:' + (250 + fromBottom * 150 + ci * 55) + 'ms;--c:' + ci + '"' +
         ' aria-label="' + label(u) + ", " + m2(u.povrsina) + ", " + STATUS[u.status].toLowerCase() + '">' +

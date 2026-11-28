@@ -8,7 +8,7 @@
   --bulb: #fff1cf;
   --bulb-dim: #a99f93;
   --bulb-off: #2a2425;
-  --bulb-off-ink: #8a7f80;
+  --bulb-off-ink: #b3a8a9;
   /* klub: domaći / gosti (boje iz loga) */
   --red: #ed1c24;
   --red-deep: #c4141b;
@@ -39,7 +39,7 @@
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; scrollbar-color: var(--ink) var(--concrete); }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 body {
-  margin: 0; background: var(--concrete); color: var(--ink);
+  margin: 0; background: var(--concrete) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='96'%3E%3Cpath d='M0 31.5H480M0 63.5H480M0 95.5H480' stroke='%23221e1f' stroke-opacity='.05'/%3E%3Cpath d='M479.5 0V96' stroke='%23221e1f' stroke-opacity='.08'/%3E%3C/svg%3E") 0 0 / 480px 96px; color: var(--ink);
   font: 400 1.0625rem/1.55 var(--body); overflow-x: hidden;
   font-variant-numeric: tabular-nums; caret-color: var(--red);
 }
@@ -170,7 +170,7 @@ img { max-width: 100%; display: block; }
 .cell .c-meta { display: flex; justify-content: space-between; gap: 6px; font: 600 .82rem/1.1 var(--label); text-transform: uppercase; letter-spacing: .04em; }
 .cell.is-on { background-color: var(--bulb); color: var(--board); }
 .cell.is-res { background-color: var(--blue); color: #fff; }
-.cell.is-off { color: #7b7071; }
+.cell.is-off { color: var(--bulb-off-ink); }
 .cell:hover { filter: brightness(1.12); }
 .cell.is-off:hover { filter: brightness(1.5); }
 .cell.is-selected { outline: 3px solid var(--red-lit); outline-offset: 3px; }
@@ -186,7 +186,7 @@ img { max-width: 100%; display: block; }
 .is-powering .cell { animation: power .55s steps(1, end) both; animation-delay: var(--d); }
 /* lov svjetla po katu */
 @keyframes chase { 0%, 100% { filter: brightness(1); } 40% { filter: brightness(1.35); } }
-.sb-row:hover .cell { animation: chase .5s var(--ease); animation-delay: calc(var(--c) * 60ms); }
+.sb-row:hover .cell, .sb-row:focus-within .cell { animation: chase .5s var(--ease); animation-delay: calc(var(--c) * 60ms); }
 
 /* ===== tabla za izmjene (detalji jedinice) ===== */
 .sub {
@@ -274,7 +274,13 @@ img { max-width: 100%; display: block; }
 .step-face h3 { font: 900 clamp(1.9rem, 3.4vw, 2.8rem)/.9 var(--display); text-transform: uppercase; }
 .step-face p { color: var(--ink-2); max-width: 46ch; }
 .step-face .arrow-link { justify-self: start; }
-.step::after { content: ""; display: block; height: 14px; background: var(--riser); }
+.steps { counter-reset: red; }
+.step { counter-increment: red; }
+.step::after {
+  content: "RED " counter(red, decimal-leading-zero); display: block; height: 22px; padding: 0 10px;
+  background: var(--riser); color: var(--ink-2); text-align: right;
+  font: 800 .8rem/22px var(--digits); letter-spacing: .12em;
+}
 @media (min-width: 960px) {
   .step-face { grid-template-columns: 1.1fr 1.3fr auto; align-items: center; }
   .step:nth-child(2) { margin-left: 7%; }
@@ -345,8 +351,10 @@ img { max-width: 100%; display: block; }
 @media (min-width: 960px) { .contact-grid { grid-template-columns: .9fr 1.1fr; gap: 80px; } }
 .contact-info { display: grid; gap: 22px; align-content: start; }
 .contact .h2 { color: #fff; }
-.big-tel { font-size: clamp(2rem, 5.2vw, 3.6rem); line-height: 1.05; color: var(--bulb); text-decoration: none; justify-self: start; }
-.big-tel:hover { color: var(--red-lit); }
+.big-tel { display: flex; flex-wrap: wrap; gap: 10px 14px; text-decoration: none; justify-self: start; color: var(--bulb); }
+.tel-group { display: flex; gap: 4px; }
+.big-tel .f { display: grid; place-items: center; width: 1.05em; height: 1.35em; font-size: clamp(1.5rem, 3.4vw, 2.5rem); line-height: 1; background: #0c0a0b; border: 1px solid var(--board-line); }
+.big-tel:hover .f { color: var(--red-lit); border-color: var(--red-lit); }
 .contact-data { display: grid; border-top: 1px solid var(--board-line); }
 .contact-data div { display: grid; grid-template-columns: 9rem 1fr; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--board-line); }
 .contact-data dt { font: 600 .9rem/1.5 var(--label); text-transform: uppercase; letter-spacing: .08em; color: var(--bulb-dim); }
@@ -408,6 +416,31 @@ img { max-width: 100%; display: block; }
   .cell { min-height: 54px; padding: 6px 6px 5px; }
   .cell .c-id { font-size: 1.15rem; }
   .cell .c-meta { font-size: .74rem; }
-  .cell .c-meta span:first-child { display: none; }
+  .cell .long { display: none; }
+  .sb .cell .short { display: inline; }
   .cell.span2 .c-meta span:first-child { display: inline; }
+}
+
+/* sobe u kratkom obliku na mobitelu */
+.cell .short { display: none; }
+
+/* najam na mobitelu: svaki prostor kao blok, bez vodoravnog pomicanja */
+@media (max-width: 639px) {
+  .rent { min-width: 0; }
+  .rent caption { white-space: normal; }
+  .rent thead { display: none; }
+  .rent tbody tr { display: grid; grid-template-columns: auto 1fr auto; gap: 4px 14px; padding: 14px 0; border-top: 1px solid var(--board-line); align-items: baseline; }
+  .rent tbody th, .rent tbody td { border: 0; padding: 0; }
+  .rent tbody th { grid-row: span 2; }
+  .rent .num { text-align: left; padding: 0; }
+  .rent tbody td:nth-child(3) { grid-column: 2 / 4; color: var(--bulb-dim); }
+  .rent tbody td:nth-child(4) { grid-column: 1 / 3; }
+  .rent tbody td:nth-child(5) { grid-column: 3; grid-row: 1; justify-self: end; }
+  .rent tbody td:nth-child(4) { grid-row: 3; }
+}
+
+/* glavna navigacija na mobitelu: svih pet kartica vidljivo */
+@media (max-width: 899px) {
+  .tabs { overflow: visible; justify-content: space-between; gap: 0; }
+  .tabs a { padding: 10px 4px; font-size: .92rem; letter-spacing: .04em; }
 }
